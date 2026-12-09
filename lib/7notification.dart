@@ -1,6 +1,7 @@
 import 'package:flutter/material.dart';
 
 import '1home.dart';
+import '8profile.dart';
 
 class NotificationsScreen extends StatefulWidget {
   const NotificationsScreen({super.key});
@@ -131,6 +132,13 @@ class _NotificationsScreenState extends State<NotificationsScreen> {
           Navigator.pop(context);
         } else if (index == 1) {
           Navigator.pop(context, true);
+        } else if (index == 2) {
+          // الصفحة الحالية
+        } else if (index == 3) {
+          Navigator.push(
+            context,
+            MaterialPageRoute(builder: (context) => const ProfileScreen()),
+          );
         }
       },
       destinations: const [
@@ -151,5 +159,7 @@ class _NotificationsScreenState extends State<NotificationsScreen> {
       ],
     );
   }
-} 
+}
+
+  
   
